@@ -58,7 +58,7 @@ what to automate, what to delegate to managed services.
 |---|---|---|
 | 01 | [poc-aws-eks-karpenter](https://github.com/ailves2009/poc-aws-eks-karpenter) | SaaS scaling from hundreds of users to millions: multi-account AWS, EKS with Karpenter (Graviton + Spot, multi-arch), Pod Identity and IRSA, GitOps with ArgoCD, RDS → Aurora path |
 | 02 | [poc-aws-eks-auto](https://github.com/ailves2009/poc-aws-eks-auto) | The same platform on EKS Auto Mode: built-in Karpenter, ALB via IngressClassParams, Pod Identity, external-dns, HPA — Terragrunt in a clean account |
-| 03 | [poc-fargate](https://github.com/ailves2009/poc-fargate) | ECS on Fargate + Fargate Spot, blue/green weighted routing on ALB, Fluent Bit → Kinesis Firehose, Cloud Map |
+| 03 | [poc-fargate](https://github.com/ailves2009/poc-fargate) | Do you need Kubernetes at all? ECS on Fargate + Fargate Spot, ECS-native blue/green with a smoke-test Lambda hook and 5xx-alarm rollback, Service Connect, FireLens → Firehose → S3; pipeline with conftest, AI plan review and a security gate |
 | 04 | [poc-azure-event-hub](https://github.com/ailves2009/poc-azure-event-hub) | Event ingestion on Azure Event Hubs, read by an unchanged Kafka client; Entra ID only (no keys), policy-as-code and an AI plan reviewer in CI |
 | — | [aws-cloud-resume-ailves](https://github.com/ailves2009/aws-cloud-resume-ailves) | [My CV site](https://cv.ailves2009.com/): S3, CloudFront, Lambda + DynamoDB in Terraform, OIDC deploys; a cost audit cut the bill from $13.66 to $0.66/month (−95%) |
 | — | [poc-azure-acr](https://github.com/ailves2009/poc-azure-acr) | Azure Container Registry, Key Vault with access policies and Linux VMs in Terraform, with a cloud-init bootstrap |
