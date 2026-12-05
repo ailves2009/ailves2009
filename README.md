@@ -54,14 +54,14 @@ Wildberries (99.99% availability), DataArt. Full history on [LinkedIn](https://w
 Each POC explores one platform engineering decision: what to standardise,
 what to automate, what to delegate to managed services.
 
-| Project | What it shows |
-|---|---|
-| [poc-aws-eks-karpenter](https://github.com/ailves2009/poc-aws-eks-karpenter) | SaaS scaling from hundreds of users to millions: multi-account AWS, EKS with Karpenter (Graviton + Spot, multi-arch), Pod Identity and IRSA, GitOps with ArgoCD, RDS → Aurora path |
-| [poc-aws-eks-auto](https://github.com/ailves2009/poc-aws-eks-auto) | The same platform on EKS Auto Mode: built-in Karpenter, ALB via IngressClassParams, Pod Identity, external-dns, HPA — Terragrunt in a clean account |
-| [poc-fargate](https://github.com/ailves2009/poc-fargate) | ECS on Fargate + Fargate Spot, blue/green weighted routing on ALB, Fluent Bit → Kinesis Firehose, Cloud Map |
-| [poc-azure-event-hub](https://github.com/ailves2009/poc-azure-event-hub) | Event ingestion on Azure Event Hubs, read by an unchanged Kafka client; Entra ID only (no keys), policy-as-code and an AI plan reviewer in CI |
-| [aws-cloud-resume-ailves](https://github.com/ailves2009/aws-cloud-resume-ailves) | [My CV site](https://cv.ailves2009.com/): S3, CloudFront, Lambda + DynamoDB in Terraform, OIDC deploys; a cost audit cut the bill from $13.66 to $0.66/month (−95%) |
-| [Azure-ACR-PoC](https://github.com/iag2009/Azure-ACR-PoC) | Azure Container Registry, Key Vault and Linux VMs in Terraform, cloud-init and a generated Ansible inventory |
+| # | Project | What it shows |
+|---|---|---|
+| 01 | [poc-aws-eks-karpenter](https://github.com/ailves2009/poc-aws-eks-karpenter) | SaaS scaling from hundreds of users to millions: multi-account AWS, EKS with Karpenter (Graviton + Spot, multi-arch), Pod Identity and IRSA, GitOps with ArgoCD, RDS → Aurora path |
+| 02 | [poc-aws-eks-auto](https://github.com/ailves2009/poc-aws-eks-auto) | The same platform on EKS Auto Mode: built-in Karpenter, ALB via IngressClassParams, Pod Identity, external-dns, HPA — Terragrunt in a clean account |
+| 03 | [poc-fargate](https://github.com/ailves2009/poc-fargate) | ECS on Fargate + Fargate Spot, blue/green weighted routing on ALB, Fluent Bit → Kinesis Firehose, Cloud Map |
+| 04 | [poc-azure-event-hub](https://github.com/ailves2009/poc-azure-event-hub) | Event ingestion on Azure Event Hubs, read by an unchanged Kafka client; Entra ID only (no keys), policy-as-code and an AI plan reviewer in CI |
+| — | [aws-cloud-resume-ailves](https://github.com/ailves2009/aws-cloud-resume-ailves) | [My CV site](https://cv.ailves2009.com/): S3, CloudFront, Lambda + DynamoDB in Terraform, OIDC deploys; a cost audit cut the bill from $13.66 to $0.66/month (−95%) |
+| — | [Azure-ACR-PoC](https://github.com/iag2009/Azure-ACR-PoC) | Azure Container Registry, Key Vault and Linux VMs in Terraform, cloud-init and a generated Ansible inventory |
 
 ---
 
